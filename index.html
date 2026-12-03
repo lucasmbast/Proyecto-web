@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio | Desarrollo Web I</title>
+  <link rel="stylesheet" href="css/bootstrap-local.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">DW<span>I.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a><a href="#integrantes">Integrantes</a><a href="#proyecto">Proyecto</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">PORTAFOLIO ACADÉMICO · SEMESTRE 2026</p>
+        <h1>Aprender, crear<br><span>y construir para la web.</span></h1>
+        <p class="lead">Un recorrido por nuestras prácticas, ejercicios y proyectos desarrollados en la asignatura Desarrollo Web I.</p>
+        <a class="btn btn-primary" href="#integrantes">Conocer los portafolios <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de desarrollo web">
+        <div class="art-window"><div class="art-bar"><i></i><i></i><i></i></div><div class="art-code"><b>&lt;/&gt;</b><span></span><span></span><span class="short"></span><span></span></div></div>
+        <div class="art-tag tag-one">HTML</div><div class="art-tag tag-two">CSS</div><div class="art-tag tag-three">JS</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="integrantes">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">NUESTRO EQUIPO</p><h2>Dos estudiantes, un mismo proyecto.</h2><p>Selecciona un perfil para explorar sus actividades individuales.</p></div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="profile-card">
+              <div class="avatar avatar-purple">AG</div><div class="profile-info"><span class="profile-label">ESTUDIANTE 01</span><h3>Alejandro Gutierrez Soleto</h3><p>Estudiante de Ingeniería en Sistemas Informáticos.</p><a class="text-link" href="estudiante1/index.html">Ver portafolio individual ↗</a></div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="profile-card">
+              <div class="avatar avatar-orange">LMB</div><div class="profile-info"><span class="profile-label">ESTUDIANTE 02</span><h3>Lucas Miranda Bastos</h3><p>Estudiante de Ingeniería en Sistemas Informáticos.</p><a class="text-link" href="estudiante2/index.html">Ver portafolio individual ↗</a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="proyecto">
+      <div class="container about-grid">
+        <div><p class="eyebrow">SOBRE EL PROYECTO</p><h2>El proceso también forma parte del resultado.</h2></div>
+        <div><p>Este sitio reúne evidencias del aprendizaje alcanzado durante el semestre: desde los primeros documentos HTML hasta el diseño con CSS, la interacción con JavaScript y el trabajo colaborativo con Git y GitHub.</p><p>El proyecto se desarrolla en un único repositorio, con una página individual para cada integrante y aportes identificables mediante ramas y commits.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>Portafolio de Desarrollo Web I</span><span>Proyecto académico · 2026</span></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
