@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio | Programación Web I</title>
+  <link rel="stylesheet" href="../css/bootstrap-local.css">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">DWI<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#actividades">Actividades</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="student-hero" id="sobre-mi">
+    <div class="container student-intro">
+      <a class="back-link" href="../index.html">← Volver al portafolio grupal</a>
+      <p class="eyebrow">PORTAFOLIO INDIVIDUAL</p>
+      <h1>Lucas Miranda Bastos</h1>
+      <p class="lead">Estudiante de ingeniería de sistemas con conocimientos en C++, HTML, GitHub, JavaScript y Cisco Packet Tracer.</p>
+      <div class="skill-pills">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>GitHub</span><span>Cisco Packet Tracer</span><span>C++</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" id="actividades">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">MI RECORRIDO</p>
+        <h2>Actividades y proyectos.</h2>
+        <p>Cada actividad incluye su descripción, evidencia y enlace a la versión funcional.</p>
+      </div>
+
+      <div class="activity-grid" id="activityGrid">
+
+        <article class="activity-card">
+          <div class="activity-image">
+            <img src="actividades/actividad01/img/captura.png" alt="Actividad 01" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
+            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+            <span class="activity-number">01</span>
+          </div>
+          <div class="activity-body">
+            <div class="activity-meta"><span>15 PAGINAS WEB</span><span>Programacion Web I</span></div>
+            <h3>Primera actividad</h3>
+            <p>Investigación de páginas web, direcciones IP, sistemas web, navegadores y tipos de páginas web.</p>
+            <a class="btn btn-outline" href="actividades/actividad01/index.html">Ver actividad ↗</a>
+          </div>
+        </article>
+
+        <article class="activity-card">
+          <div class="activity-image">
+            <img src="actividades/actividad02/img/Captura.png" alt="Actividad 02" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
+            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+            <span class="activity-number">02</span>
+          </div>
+          <div class="activity-body">
+            <div class="activity-meta"><span>TIPOS DE HOSTING</span><span>Programacion Web I</span></div>
+            <h3>Segunda actividad</h3>
+            <p>Investigación de hosting compartido, dedicado, VPS y Cloud, sus características, ventajas, desventajas y precios.</p>
+            <a class="btn btn-outline" href="actividades/actividad02/index.html">Ver actividad ↗</a>
+          </div>
+        </article>
+
+        <article class="activity-card">
+          <div class="activity-image">
+            <img src="actividades/actividad03/img/captura.png" alt="Actividad 03" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
+            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+            <span class="activity-number">03</span>
+          </div>
+          <div class="activity-body">
+            <div class="activity-meta"><span>SERVIDOR PROXY</span><span>Programacion Web I</span></div>
+            <h3>Tercera actividad</h3>
+            <p>Informe y exposición sobre un servidor Proxy.</p>
+            <a class="btn btn-outline" href="actividades/actividad03/index.html">Ver actividad ↗</a>
+          </div>
+        </article>
+
+        <article class="activity-card">
+          <div class="activity-image">
+            <img src="actividades/actividad04/img/captura.png" alt="Actividad 04" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">
+            <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+            <span class="activity-number">04</span>
+          </div>
+          <div class="activity-body">
+            <div class="activity-meta"><span>Auditoria HTML</span><span>Programacion Web I</span></div>
+            <h3>Cuarta actividad</h3>
+            <p>Auditoria de paginas asignadas por el profesor para revisar su codigo fuente y las etiquetas que tenia la pagina</p>
+            <a class="btn btn-outline" href="actividades/actividad04/index.html">Ver actividad ↗</a>
+          </div>
+        </article>
+
+        <script>
+          const actividades = {
+            5:  { etiqueta: "CSS Y STYLE", titulo: "Quinta actividad",        descripcion: "En parrafos, colocar 3 chistes, aplicar reglas de color y fondo, 2 hipervinculos, pintar seleccionando por clase y una lista de 3 lenguajes de programacion, pintar cada lengu", captura: "captura.png" },
+            6:  { etiqueta: "Modelo de cajas", titulo: "Sexta actividad",         descripcion: "Hacer 3 cajas diferentes en html ", captura: "captura.png" },
+            7:  { etiqueta: "Color, tipografia y iconografia", titulo: "Séptima actividad",       descripcion: "Hacer un informe sobres los diferentes usos de colores, tipografias y iconografias en html con ejemplos", captura: "Screenshot%20(279).png" },
+            8:  { etiqueta: "Creacion de cuentas", titulo: "Octava actividad",        descripcion: "Crear cuentas de gitlab y github con nuestros correos y editar los perfiles", captura: "captura.png" },
+            9:  { etiqueta: "Repositorio GIT", titulo: "Novena actividad",        descripcion: "Crear un repositarioa que hable sobre git y github con IA utilizando al menos 3 commits", captura: "captura.png" },
+            10: { etiqueta: "Alternativas", titulo: "Décima actividad",        descripcion: "Realizar un informe sobre 3 alternativas a Git y 3 a GitHub", captura: "captura.png" },
+            11: { etiqueta: "BOOTSTRAP 1", titulo: "Practica de los diferentes usos que tiene BOOTSTRAP",      descripcion: "", captura: "captura.png" },
+            12: { etiqueta: "BOOTSTRAP 2", titulo: "Duodécima actividad",     descripcion: "Practica del uso de grillas en BOOTSTRAP", captura: "captura.png" },
+            13: { etiqueta: "BOOTSTRAP local", titulo: "Decimotercera actividad", descripcion: "Uso de BOOTSTRAP descargandolo de forma local realizando un album con varias opciones", captura: "captura.png" },
+            14: { etiqueta: "Album de pandas", titulo: "Decimocuarta actividad",  descripcion: "Elegir entre las opcioes de muestra de BOOTSTRAP y colocar una que en este caso es un album ", captura: "captura.png" },
+            15: { etiqueta: "Mapa mental", titulo: "Decimoquinta actividad",  descripcion: "Mapa mental sobre el consumo de APIs", captura: "captura.png" },
+            16: { etiqueta: "Repositorio compartido", titulo: "Decimosexta actividad",   descripcion: "Creacion de un repositorio compartido con un compañero que muestre 2 servicios diferentes", captura: "captura.png" }
+          };
+
+          for (const i of Object.keys(actividades).map(Number)) {
+            const numero = String(i).padStart(2, "0");
+            const act = actividades[i];
+            const etiqueta = act.etiqueta || "EVIDENCIA POR AGREGAR";
+            const descripcion = act.descripcion || "Descripción pendiente de agregar.";
+            const imagen = act.captura
+              ? `<img src="actividades/actividad${numero}/img/${act.captura}" alt="Actividad ${numero}" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')">`
+              : "";
+
+            document.write(`
+              <article class="activity-card">
+                <div class="activity-image">
+                  ${imagen}
+                  <span class="placeholder-label">CAPTURA<br>POR AGREGAR</span>
+                  <span class="activity-number">${numero}</span>
+                </div>
+                <div class="activity-body">
+                  <div class="activity-meta">
+                    <span>${etiqueta}</span>
+                    <span>Programacion Web I</span>
+                  </div>
+                  <h3>${act.titulo}</h3>
+                  <p>${descripcion}</p>
+                  <a class="btn btn-outline"
+                    href="actividades/actividad${numero}/index.html">
+                    Ver actividad ↗
+                  </a>
+                </div>
+              </article>
+            `);
+          }
+        </script>
+
+      </div>
+
+      <div class="notice">
+        <strong>Antes de entregar:</strong>
+        agrega las capturas reales en las carpetas img, verifica los enlaces de vista previa y completa las actividades que falten.
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Lucas Miranda Bastos</span>
+      <a href="../index.html">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
